@@ -15,9 +15,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 15.8,
-      "current_price": 21.83,
-      "unrealised_pnl_pct": -0.411,
-      "days_held": 8,
+      "current_price": 21.88,
+      "unrealised_pnl_pct": -0.182,
+      "days_held": 9,
       "peak_pnl_pct": 0.0,
       "checkpoints": {
         "4": -0.547
@@ -38,10 +38,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 15.8,
-      "current_price": 60450.0,
-      "unrealised_pnl_pct": 3.333,
-      "days_held": 8,
-      "peak_pnl_pct": 3.333,
+      "current_price": 60860.0,
+      "unrealised_pnl_pct": 4.034,
+      "days_held": 9,
+      "peak_pnl_pct": 4.034,
       "checkpoints": {
         "4": 2.393
       }
@@ -61,10 +61,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 17.1,
-      "current_price": 2519.0,
-      "unrealised_pnl_pct": 4.936,
-      "days_held": 7,
-      "peak_pnl_pct": 4.936,
+      "current_price": 2524.5,
+      "unrealised_pnl_pct": 5.166,
+      "days_held": 8,
+      "peak_pnl_pct": 5.166,
       "checkpoints": {
         "4": -1.271
       }
@@ -84,10 +84,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 17.1,
-      "current_price": 5960.0,
-      "unrealised_pnl_pct": 7.795,
-      "days_held": 7,
-      "peak_pnl_pct": 7.795,
+      "current_price": 6068.0,
+      "unrealised_pnl_pct": 9.749,
+      "days_held": 8,
+      "peak_pnl_pct": 9.749,
       "checkpoints": {
         "4": -0.669
       }
@@ -107,9 +107,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 21.0,
-      "current_price": 67.06,
-      "unrealised_pnl_pct": -0.134,
-      "days_held": 5,
+      "current_price": 66.31,
+      "unrealised_pnl_pct": -1.251,
+      "days_held": 6,
       "peak_pnl_pct": 4.423,
       "checkpoints": {
         "4": 3.291
@@ -130,9 +130,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 21.0,
-      "current_price": 1349.5,
-      "unrealised_pnl_pct": 2.663,
-      "days_held": 5,
+      "current_price": 1332.0,
+      "unrealised_pnl_pct": 1.331,
+      "days_held": 6,
       "peak_pnl_pct": 2.701,
       "checkpoints": {
         "4": 2.701
@@ -153,10 +153,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 22.3,
-      "current_price": 94.1,
-      "unrealised_pnl_pct": 5.352,
-      "days_held": 4,
-      "peak_pnl_pct": 5.352,
+      "current_price": 96.5,
+      "unrealised_pnl_pct": 8.039,
+      "days_held": 5,
+      "peak_pnl_pct": 8.039,
       "checkpoints": {
         "4": 5.352
       }
@@ -176,10 +176,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.9,
-      "current_price": 24410.0,
-      "unrealised_pnl_pct": 0.349,
-      "days_held": 1,
-      "peak_pnl_pct": 0.349,
+      "current_price": 24510.0,
+      "unrealised_pnl_pct": 0.761,
+      "days_held": 2,
+      "peak_pnl_pct": 0.761,
       "checkpoints": {}
     }
   ],
