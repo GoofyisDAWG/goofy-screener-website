@@ -15,12 +15,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 15.8,
-      "current_price": 21.88,
-      "unrealised_pnl_pct": -0.182,
-      "days_held": 9,
-      "peak_pnl_pct": 0.0,
+      "current_price": 21.93,
+      "unrealised_pnl_pct": 0.046,
+      "days_held": 10,
+      "peak_pnl_pct": 0.046,
       "checkpoints": {
-        "4": -0.547
+        "4": -0.547,
+        "10": 0.046
       }
     },
     {
@@ -38,12 +39,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 15.8,
-      "current_price": 60860.0,
-      "unrealised_pnl_pct": 4.034,
-      "days_held": 9,
-      "peak_pnl_pct": 4.034,
+      "current_price": 63650.0,
+      "unrealised_pnl_pct": 8.803,
+      "days_held": 11,
+      "peak_pnl_pct": 8.803,
       "checkpoints": {
-        "4": 2.393
+        "4": 2.393,
+        "10": 6.017
       }
     },
     {
@@ -61,12 +63,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 17.1,
-      "current_price": 2524.5,
-      "unrealised_pnl_pct": 5.166,
-      "days_held": 8,
+      "current_price": 2507.5,
+      "unrealised_pnl_pct": 4.457,
+      "days_held": 10,
       "peak_pnl_pct": 5.166,
       "checkpoints": {
-        "4": -1.271
+        "4": -1.271,
+        "10": 4.457
       }
     },
     {
@@ -84,12 +87,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 17.1,
-      "current_price": 6068.0,
-      "unrealised_pnl_pct": 9.749,
-      "days_held": 8,
-      "peak_pnl_pct": 9.749,
+      "current_price": 6186.0,
+      "unrealised_pnl_pct": 11.883,
+      "days_held": 10,
+      "peak_pnl_pct": 11.883,
       "checkpoints": {
-        "4": -0.669
+        "4": -0.669,
+        "10": 11.883
       }
     },
     {
@@ -107,9 +111,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 21.0,
-      "current_price": 66.31,
-      "unrealised_pnl_pct": -1.251,
-      "days_held": 6,
+      "current_price": 66.94,
+      "unrealised_pnl_pct": -0.313,
+      "days_held": 7,
       "peak_pnl_pct": 4.423,
       "checkpoints": {
         "4": 3.291
@@ -130,9 +134,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 21.0,
-      "current_price": 1332.0,
-      "unrealised_pnl_pct": 1.331,
-      "days_held": 6,
+      "current_price": 1341.0,
+      "unrealised_pnl_pct": 2.016,
+      "days_held": 8,
       "peak_pnl_pct": 2.701,
       "checkpoints": {
         "4": 2.701
@@ -153,9 +157,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 22.3,
-      "current_price": 96.5,
-      "unrealised_pnl_pct": 8.039,
-      "days_held": 5,
+      "current_price": 94.97,
+      "unrealised_pnl_pct": 6.326,
+      "days_held": 6,
       "peak_pnl_pct": 8.039,
       "checkpoints": {
         "4": 5.352
@@ -176,11 +180,29 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.9,
-      "current_price": 24510.0,
-      "unrealised_pnl_pct": 0.761,
-      "days_held": 2,
-      "peak_pnl_pct": 0.761,
-      "checkpoints": {}
+      "current_price": 25830.0,
+      "unrealised_pnl_pct": 6.187,
+      "days_held": 4,
+      "peak_pnl_pct": 6.187,
+      "checkpoints": {
+        "4": 6.187
+      }
+    },
+    {
+      "asset": "PM",
+      "market": "US",
+      "entry_date": "2026-12-03",
+      "entry_price": 185.55,
+      "hold_days_target": 20,
+      "size_pct": NaN,
+      "ml_score": 81.6,
+      "val_auc": 0.497,
+      "strategy": "RSI",
+      "tier": "S",
+      "score": 84,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 24.6
     }
   ],
   "closed": [
@@ -1396,7 +1418,7 @@
     "run": 28,
     "label": "Phase 10A: Proven Trio + Tight Pullback 5% + RSI-65 Gate + 15d Cooldown (Run 28)",
     "created": "2026-07-18",
-    "total_logged": 54,
+    "total_logged": 55,
     "config": {
       "stop_loss_pct": 8.0,
       "take_profit_pct": 15.0,

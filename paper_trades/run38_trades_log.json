@@ -4,7 +4,7 @@
       "asset": "4004.T",
       "market": "JPX",
       "entry_date": "2026-12-02",
-      "entry_price": 14085.0,
+      "entry_price": 14100.0,
       "hold_days_target": 20,
       "size_pct": 2.3,
       "ml_score": 61.3,
@@ -14,7 +14,12 @@
       "score": 49,
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
-      "spy_adx_at_entry": 24.9
+      "spy_adx_at_entry": 24.9,
+      "current_price": 15620.0,
+      "unrealised_pnl_pct": 10.78,
+      "days_held": 1,
+      "peak_pnl_pct": 10.78,
+      "checkpoints": {}
     }
   ],
   "closed": [

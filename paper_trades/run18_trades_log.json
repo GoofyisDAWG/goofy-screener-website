@@ -15,10 +15,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 14.6,
-      "current_price": 3601.0,
-      "unrealised_pnl_pct": 1.437,
-      "days_held": 13,
-      "peak_pnl_pct": 1.437,
+      "current_price": 3731.0,
+      "unrealised_pnl_pct": 5.099,
+      "days_held": 15,
+      "peak_pnl_pct": 5.099,
       "checkpoints": {
         "4": -4.535,
         "10": -0.817
@@ -39,9 +39,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 14.0,
-      "current_price": 38.61,
-      "unrealised_pnl_pct": 6.591,
-      "days_held": 12,
+      "current_price": 37.73,
+      "unrealised_pnl_pct": 4.162,
+      "days_held": 13,
       "peak_pnl_pct": 11.45,
       "checkpoints": {
         "4": 6.283,
@@ -63,9 +63,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 15.0,
-      "current_price": 96.5,
-      "unrealised_pnl_pct": 14.012,
-      "days_held": 10,
+      "current_price": 94.97,
+      "unrealised_pnl_pct": 12.205,
+      "days_held": 11,
       "peak_pnl_pct": 14.012,
       "checkpoints": {
         "4": 5.411,
@@ -87,10 +87,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 15.0,
-      "current_price": 60860.0,
-      "unrealised_pnl_pct": 3.433,
-      "days_held": 10,
-      "peak_pnl_pct": 3.433,
+      "current_price": 63650.0,
+      "unrealised_pnl_pct": 8.175,
+      "days_held": 12,
+      "peak_pnl_pct": 8.175,
       "checkpoints": {
         "10": 3.433
       }
@@ -110,12 +110,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 15.8,
-      "current_price": 21.88,
-      "unrealised_pnl_pct": -0.182,
-      "days_held": 9,
-      "peak_pnl_pct": 0.0,
+      "current_price": 21.93,
+      "unrealised_pnl_pct": 0.046,
+      "days_held": 10,
+      "peak_pnl_pct": 0.046,
       "checkpoints": {
-        "4": -0.547
+        "4": -0.547,
+        "10": 0.046
       }
     },
     {
@@ -133,10 +134,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 19.2,
-      "current_price": 24510.0,
-      "unrealised_pnl_pct": 7.101,
-      "days_held": 7,
-      "peak_pnl_pct": 7.101,
+      "current_price": 25830.0,
+      "unrealised_pnl_pct": 12.869,
+      "days_held": 9,
+      "peak_pnl_pct": 12.869,
       "checkpoints": {
         "4": 2.447
       }
@@ -156,9 +157,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 21.0,
-      "current_price": 1332.0,
-      "unrealised_pnl_pct": 1.331,
-      "days_held": 6,
+      "current_price": 1341.0,
+      "unrealised_pnl_pct": 2.016,
+      "days_held": 8,
       "peak_pnl_pct": 2.701,
       "checkpoints": {
         "4": 2.701
@@ -179,11 +180,45 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.9,
-      "current_price": 4850.0,
-      "unrealised_pnl_pct": 3.677,
-      "days_held": 2,
-      "peak_pnl_pct": 3.677,
-      "checkpoints": {}
+      "current_price": 5098.0,
+      "unrealised_pnl_pct": 8.978,
+      "days_held": 4,
+      "peak_pnl_pct": 8.978,
+      "checkpoints": {
+        "4": 8.978
+      }
+    },
+    {
+      "asset": "PM",
+      "market": "US",
+      "entry_date": "2026-12-03",
+      "entry_price": 185.55,
+      "hold_days_target": 20,
+      "size_pct": NaN,
+      "ml_score": 81.6,
+      "val_auc": 0.497,
+      "strategy": "RSI",
+      "tier": "S",
+      "score": 84,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 24.6
+    },
+    {
+      "asset": "RIO.AX",
+      "market": "ASX",
+      "entry_date": "2026-12-03",
+      "entry_price": 147.19,
+      "hold_days_target": 20,
+      "size_pct": 16.1,
+      "ml_score": 82.1,
+      "val_auc": 0.555,
+      "strategy": "RSI",
+      "tier": "A",
+      "score": 66,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 24.6
     }
   ],
   "closed": [
@@ -1903,7 +1938,7 @@
     "run": 18,
     "label": "Full Quality Block: No MACD/BB/RSI-Div/RS, ML\u226580, Tiered Floor (Run 18)",
     "created": "2026-07-12",
-    "total_logged": 74,
+    "total_logged": 76,
     "config": {
       "stop_loss_pct": 8.0,
       "take_profit_pct": 15.0,
