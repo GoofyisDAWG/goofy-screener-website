@@ -15,10 +15,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 14.6,
-      "current_price": 3731.0,
-      "unrealised_pnl_pct": 5.099,
-      "days_held": 15,
-      "peak_pnl_pct": 5.099,
+      "current_price": 3985.0,
+      "unrealised_pnl_pct": 12.254,
+      "days_held": 17,
+      "peak_pnl_pct": 12.254,
       "checkpoints": {
         "4": -4.535,
         "10": -0.817
@@ -39,9 +39,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 14.6,
-      "current_price": 3674.0,
-      "unrealised_pnl_pct": 7.239,
-      "days_held": 15,
+      "current_price": 3578.0,
+      "unrealised_pnl_pct": 4.437,
+      "days_held": 17,
       "peak_pnl_pct": 9.545,
       "checkpoints": {
         "4": 6.013,
@@ -63,9 +63,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 15.0,
-      "current_price": 63650.0,
-      "unrealised_pnl_pct": 8.175,
-      "days_held": 12,
+      "current_price": 60510.0,
+      "unrealised_pnl_pct": 2.838,
+      "days_held": 14,
       "peak_pnl_pct": 8.175,
       "checkpoints": {
         "10": 3.433
@@ -86,9 +86,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 15.8,
-      "current_price": 22.27,
-      "unrealised_pnl_pct": 1.597,
-      "days_held": 12,
+      "current_price": 22.09,
+      "unrealised_pnl_pct": 0.776,
+      "days_held": 13,
       "peak_pnl_pct": 1.597,
       "checkpoints": {
         "4": -0.547,
@@ -110,37 +110,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 17.1,
-      "current_price": 2507.5,
-      "unrealised_pnl_pct": 4.457,
-      "days_held": 10,
+      "current_price": 2478.5,
+      "unrealised_pnl_pct": 3.249,
+      "days_held": 12,
       "peak_pnl_pct": 5.166,
       "checkpoints": {
         "4": -1.271,
         "10": 4.457
-      }
-    },
-    {
-      "asset": "4063.T",
-      "market": "JPX",
-      "entry_date": "2026-11-19",
-      "entry_price": 5529.0,
-      "hold_days_target": 20,
-      "size_pct": 11.8,
-      "ml_score": 79.6,
-      "val_auc": 0.5,
-      "strategy": "RSI",
-      "tier": "B",
-      "score": 49,
-      "p7_verdict": "TRADE",
-      "adaptive_throttled": false,
-      "spy_adx_at_entry": 17.1,
-      "current_price": 6186.0,
-      "unrealised_pnl_pct": 11.883,
-      "days_held": 10,
-      "peak_pnl_pct": 11.883,
-      "checkpoints": {
-        "4": -0.669,
-        "10": 11.883
       }
     },
     {
@@ -158,12 +134,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 19.2,
-      "current_price": 25830.0,
-      "unrealised_pnl_pct": 12.869,
-      "days_held": 9,
+      "current_price": 25520.0,
+      "unrealised_pnl_pct": 11.514,
+      "days_held": 11,
       "peak_pnl_pct": 12.869,
       "checkpoints": {
-        "4": 2.447
+        "4": 2.447,
+        "10": 11.492
       }
     },
     {
@@ -181,12 +158,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 19.2,
-      "current_price": 30470.0,
-      "unrealised_pnl_pct": 2.472,
-      "days_held": 9,
-      "peak_pnl_pct": 4.893,
+      "current_price": 31430.0,
+      "unrealised_pnl_pct": 5.7,
+      "days_held": 11,
+      "peak_pnl_pct": 5.7,
       "checkpoints": {
-        "4": 4.893
+        "4": 4.893,
+        "10": 3.918
       }
     },
     {
@@ -204,12 +182,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 21.0,
-      "current_price": 1341.0,
-      "unrealised_pnl_pct": 2.016,
-      "days_held": 8,
+      "current_price": 1305.0,
+      "unrealised_pnl_pct": -0.723,
+      "days_held": 10,
       "peak_pnl_pct": 2.701,
       "checkpoints": {
-        "4": 2.701
+        "4": 2.701,
+        "10": -0.723
       }
     },
     {
@@ -227,11 +206,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 25.1,
-      "current_price": 2622.0,
-      "unrealised_pnl_pct": 0.711,
-      "days_held": 3,
+      "current_price": 2592.0,
+      "unrealised_pnl_pct": -0.442,
+      "days_held": 5,
       "peak_pnl_pct": 2.477,
-      "checkpoints": {}
+      "checkpoints": {
+        "4": -3.092
+      }
     },
     {
       "asset": "CI",
@@ -248,10 +229,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.9,
-      "current_price": 274.97,
-      "unrealised_pnl_pct": 2.589,
-      "days_held": 2,
-      "peak_pnl_pct": 2.589,
+      "current_price": 269.63,
+      "unrealised_pnl_pct": 0.597,
+      "days_held": 3,
+      "peak_pnl_pct": 2.16,
       "checkpoints": {}
     },
     {
@@ -269,10 +250,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.6,
-      "current_price": 189.985,
-      "unrealised_pnl_pct": 1.029,
-      "days_held": 1,
-      "peak_pnl_pct": 1.029,
+      "current_price": 188.94,
+      "unrealised_pnl_pct": 0.473,
+      "days_held": 2,
+      "peak_pnl_pct": 1.367,
       "checkpoints": {}
     },
     {
@@ -290,17 +271,17 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.6,
-      "current_price": 148.67,
-      "unrealised_pnl_pct": -0.04,
-      "days_held": 1,
-      "peak_pnl_pct": 0.0,
+      "current_price": 150.37,
+      "unrealised_pnl_pct": 1.103,
+      "days_held": 2,
+      "peak_pnl_pct": 1.103,
       "checkpoints": {}
     },
     {
       "asset": "TSCO",
       "market": "US",
       "entry_date": "2026-12-04",
-      "entry_price": 37.515,
+      "entry_price": 37.39,
       "hold_days_target": 20,
       "size_pct": 6.4,
       "ml_score": 86.9,
@@ -310,7 +291,44 @@
       "score": 35,
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
-      "spy_adx_at_entry": 24.8
+      "spy_adx_at_entry": 24.8,
+      "current_price": 34.79,
+      "unrealised_pnl_pct": -6.954,
+      "days_held": 1,
+      "peak_pnl_pct": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "asset": "6503.T",
+      "market": "JPX",
+      "entry_date": "2026-12-07",
+      "entry_price": 4943.0,
+      "hold_days_target": 20,
+      "size_pct": 10.0,
+      "ml_score": 79.3,
+      "val_auc": 0.468,
+      "strategy": "RSI",
+      "tier": "A",
+      "score": 62,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 25.6
+    },
+    {
+      "asset": "4063.T",
+      "market": "JPX",
+      "entry_date": "2026-12-07",
+      "entry_price": 5707.0,
+      "hold_days_target": 20,
+      "size_pct": 8.2,
+      "ml_score": 79.4,
+      "val_auc": 0.5,
+      "strategy": "RSI",
+      "tier": "B",
+      "score": 50,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 25.6
     }
   ],
   "closed": [
@@ -4448,13 +4466,40 @@
       "win": true,
       "exit_reason": "SIGNAL_REVERSAL",
       "reversal_verdict": "ML HOLD"
+    },
+    {
+      "asset": "4063.T",
+      "market": "JPX",
+      "entry_date": "2026-11-19",
+      "entry_price": 5529.0,
+      "hold_days_target": 20,
+      "size_pct": 11.8,
+      "ml_score": 79.6,
+      "val_auc": 0.5,
+      "strategy": "RSI",
+      "tier": "B",
+      "score": 49,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 17.1,
+      "exit_date": "2026-12-07",
+      "exit_price": 5707.0,
+      "days_held": 12,
+      "pnl_pct": 3.219,
+      "peak_pnl_pct": 11.883,
+      "win": true,
+      "exit_reason": "TRAILING_STOP",
+      "checkpoints": {
+        "4": -0.669,
+        "10": 11.883
+      }
     }
   ],
   "metadata": {
     "run": 29,
     "label": "Phase 10B: All Strats ML\u226570 + Breakout MA20 Confirmation (Run 29)",
     "created": "2026-07-18",
-    "total_logged": 174,
+    "total_logged": 176,
     "config": {
       "stop_loss_pct": 8.0,
       "take_profit_pct": 15.0,
