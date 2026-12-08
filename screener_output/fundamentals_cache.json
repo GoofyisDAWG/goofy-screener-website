@@ -7886,7 +7886,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-07T23:00:16.358864"
+    "fetched_at": "2026-12-08T21:42:41.920500"
   },
   "QQQ": {
     "ticker": "QQQ",
@@ -7895,7 +7895,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-07T23:00:16.358886"
+    "fetched_at": "2026-12-08T21:42:41.920508"
   },
   "GLD": {
     "ticker": "GLD",
@@ -7904,7 +7904,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-07T23:00:16.358891"
+    "fetched_at": "2026-12-08T21:42:41.920510"
   },
   "TLT": {
     "ticker": "TLT",
@@ -7913,7 +7913,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-07T23:00:16.358894"
+    "fetched_at": "2026-12-08T21:42:41.920512"
   },
   "IWM": {
     "ticker": "IWM",
@@ -7922,7 +7922,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-07T23:00:16.358898"
+    "fetched_at": "2026-12-08T21:42:41.920513"
   },
   "VTI": {
     "ticker": "VTI",
@@ -11851,7 +11851,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-07T23:00:59.580980"
+    "fetched_at": "2026-12-08T21:42:41.920855"
   },
   "STW.AX": {
     "ticker": "STW.AX",
@@ -11860,7 +11860,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-07T23:00:59.580991"
+    "fetched_at": "2026-12-08T21:42:41.920859"
   },
   "VAS.AX": {
     "ticker": "VAS.AX",
@@ -11869,7 +11869,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-07T23:00:59.580995"
+    "fetched_at": "2026-12-08T21:42:41.920861"
   },
   "VGS.AX": {
     "ticker": "VGS.AX",
@@ -17718,7 +17718,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-07T23:02:01.708654"
+    "fetched_at": "2026-12-08T21:42:41.921305"
   },
   "1306.T": {
     "ticker": "1306.T",
@@ -17727,6 +17727,6 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-07T23:02:01.708676"
+    "fetched_at": "2026-12-08T21:42:41.921309"
   }
 }
