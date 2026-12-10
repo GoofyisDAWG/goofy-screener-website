@@ -15,10 +15,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 14.6,
-      "current_price": 3985.0,
-      "unrealised_pnl_pct": 12.254,
-      "days_held": 17,
-      "peak_pnl_pct": 12.254,
+      "current_price": 4037.0,
+      "unrealised_pnl_pct": 13.718,
+      "days_held": 19,
+      "peak_pnl_pct": 13.718,
       "checkpoints": {
         "4": -4.535,
         "10": -0.817
@@ -39,9 +39,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 15.0,
-      "current_price": 60510.0,
-      "unrealised_pnl_pct": 2.838,
-      "days_held": 14,
+      "current_price": 62370.0,
+      "unrealised_pnl_pct": 5.999,
+      "days_held": 16,
       "peak_pnl_pct": 8.175,
       "checkpoints": {
         "10": 3.433
@@ -62,10 +62,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 15.8,
-      "current_price": 22.17,
-      "unrealised_pnl_pct": 1.141,
-      "days_held": 14,
-      "peak_pnl_pct": 1.597,
+      "current_price": 22.48,
+      "unrealised_pnl_pct": 2.555,
+      "days_held": 15,
+      "peak_pnl_pct": 2.555,
       "checkpoints": {
         "4": -0.547,
         "10": 0.046
@@ -86,9 +86,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 19.2,
-      "current_price": 25520.0,
-      "unrealised_pnl_pct": 11.514,
-      "days_held": 11,
+      "current_price": 24795.0,
+      "unrealised_pnl_pct": 8.346,
+      "days_held": 13,
       "peak_pnl_pct": 12.869,
       "checkpoints": {
         "4": 2.447,
@@ -110,9 +110,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 21.0,
-      "current_price": 1305.0,
-      "unrealised_pnl_pct": -0.723,
-      "days_held": 10,
+      "current_price": 1301.5,
+      "unrealised_pnl_pct": -0.989,
+      "days_held": 12,
       "peak_pnl_pct": 2.701,
       "checkpoints": {
         "4": 2.701,
@@ -134,9 +134,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.9,
-      "current_price": 4943.0,
-      "unrealised_pnl_pct": 5.665,
-      "days_held": 6,
+      "current_price": 4873.0,
+      "unrealised_pnl_pct": 4.168,
+      "days_held": 8,
       "peak_pnl_pct": 8.978,
       "checkpoints": {
         "4": 8.978
@@ -157,11 +157,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.6,
-      "current_price": 188.61,
-      "unrealised_pnl_pct": 0.298,
-      "days_held": 3,
+      "current_price": 187.47,
+      "unrealised_pnl_pct": -0.308,
+      "days_held": 4,
       "peak_pnl_pct": 1.367,
-      "checkpoints": {}
+      "checkpoints": {
+        "4": -0.308
+      }
     },
     {
       "asset": "RIO.AX",
@@ -178,11 +180,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.6,
-      "current_price": 150.83,
-      "unrealised_pnl_pct": 1.412,
-      "days_held": 3,
+      "current_price": 149.83,
+      "unrealised_pnl_pct": 0.74,
+      "days_held": 4,
       "peak_pnl_pct": 1.412,
-      "checkpoints": {}
+      "checkpoints": {
+        "4": 0.74
+      }
     },
     {
       "asset": "TSCO",
@@ -199,11 +203,27 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.8,
-      "current_price": 34.97,
-      "unrealised_pnl_pct": -6.472,
-      "days_held": 2,
+      "current_price": 35.09,
+      "unrealised_pnl_pct": -6.151,
+      "days_held": 3,
       "peak_pnl_pct": 0.0,
       "checkpoints": {}
+    },
+    {
+      "asset": "7203.T",
+      "market": "JPX",
+      "entry_date": "2026-12-09",
+      "entry_price": 3368.0,
+      "hold_days_target": 20,
+      "size_pct": 10.8,
+      "ml_score": 91.1,
+      "val_auc": 0.511,
+      "strategy": "RSI",
+      "tier": "B",
+      "score": 59,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 27.0
     }
   ],
   "closed": [
@@ -2694,6 +2714,6 @@
   ],
   "metadata": {
     "created": "2026-06-22",
-    "total_logged": 106
+    "total_logged": 107
   }
 }

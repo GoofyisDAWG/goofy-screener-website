@@ -15,9 +15,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 21.0,
-      "current_price": 1305.0,
-      "unrealised_pnl_pct": -0.723,
-      "days_held": 10,
+      "current_price": 1301.5,
+      "unrealised_pnl_pct": -0.989,
+      "days_held": 12,
       "peak_pnl_pct": 2.701,
       "checkpoints": {
         "4": 2.701,
@@ -39,35 +39,12 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 25.1,
-      "current_price": 2592.0,
-      "unrealised_pnl_pct": -0.442,
-      "days_held": 5,
+      "current_price": 2513.0,
+      "unrealised_pnl_pct": -3.476,
+      "days_held": 7,
       "peak_pnl_pct": 2.477,
       "checkpoints": {
         "4": -3.092
-      }
-    },
-    {
-      "asset": "SYY",
-      "market": "US",
-      "entry_date": "2026-12-02",
-      "entry_price": 81.74,
-      "hold_days_target": 20,
-      "size_pct": 13.7,
-      "ml_score": 57.9,
-      "val_auc": 0.478,
-      "strategy": "Bollinger Bands",
-      "tier": "A",
-      "score": 62,
-      "p7_verdict": "TRADE",
-      "adaptive_throttled": false,
-      "spy_adx_at_entry": 24.9,
-      "current_price": 82.57,
-      "unrealised_pnl_pct": 1.015,
-      "days_held": 4,
-      "peak_pnl_pct": 2.006,
-      "checkpoints": {
-        "4": 1.015
       }
     },
     {
@@ -85,11 +62,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.9,
-      "current_price": 13205.0,
-      "unrealised_pnl_pct": -6.348,
-      "days_held": 3,
+      "current_price": 13870.0,
+      "unrealised_pnl_pct": -1.631,
+      "days_held": 5,
       "peak_pnl_pct": 10.78,
-      "checkpoints": {}
+      "checkpoints": {
+        "4": -2.589
+      }
     },
     {
       "asset": "HUB.AX",
@@ -106,9 +85,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.8,
-      "current_price": 71.43,
-      "unrealised_pnl_pct": -2.405,
-      "days_held": 2,
+      "current_price": 71.75,
+      "unrealised_pnl_pct": -1.967,
+      "days_held": 3,
       "peak_pnl_pct": 0.0,
       "checkpoints": {}
     },
@@ -127,17 +106,17 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 25.6,
-      "current_price": null,
-      "unrealised_pnl_pct": null,
-      "days_held": 1,
-      "peak_pnl_pct": 0.0,
+      "current_price": 4873.0,
+      "unrealised_pnl_pct": -1.416,
+      "days_held": 2,
+      "peak_pnl_pct": 0.223,
       "checkpoints": {}
     },
     {
       "asset": "9020.T",
       "market": "JPX",
       "entry_date": "2026-12-08",
-      "entry_price": 3945.0,
+      "entry_price": 3888.0,
       "hold_days_target": 20,
       "size_pct": 7.9,
       "ml_score": 52.0,
@@ -147,7 +126,60 @@
       "score": 61,
       "p7_verdict": "ML HOLD",
       "adaptive_throttled": false,
-      "spy_adx_at_entry": 26.2
+      "spy_adx_at_entry": 26.2,
+      "current_price": 3926.0,
+      "unrealised_pnl_pct": 0.977,
+      "days_held": 1,
+      "peak_pnl_pct": 0.977,
+      "checkpoints": {}
+    },
+    {
+      "asset": "KR",
+      "market": "US",
+      "entry_date": "2026-12-09",
+      "entry_price": 68.12,
+      "hold_days_target": 20,
+      "size_pct": 9.3,
+      "ml_score": 74.9,
+      "val_auc": 0.458,
+      "strategy": "RSI",
+      "tier": "A",
+      "score": 54,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 27.0
+    },
+    {
+      "asset": "7203.T",
+      "market": "JPX",
+      "entry_date": "2026-12-09",
+      "entry_price": 3368.0,
+      "hold_days_target": 20,
+      "size_pct": 10.8,
+      "ml_score": 91.1,
+      "val_auc": 0.511,
+      "strategy": "RSI",
+      "tier": "B",
+      "score": 59,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 27.0
+    },
+    {
+      "asset": "7741.T",
+      "market": "JPX",
+      "entry_date": "2026-12-09",
+      "entry_price": 24795.0,
+      "hold_days_target": 20,
+      "size_pct": 3.1,
+      "ml_score": 81.7,
+      "val_auc": 0.521,
+      "strategy": "Mean Reversion",
+      "tier": "B",
+      "score": 31,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 27.0
     }
   ],
   "closed": [
@@ -3823,13 +3855,40 @@
         "4": 6.283,
         "10": 10.456
       }
+    },
+    {
+      "asset": "SYY",
+      "market": "US",
+      "entry_date": "2026-12-02",
+      "entry_price": 81.74,
+      "hold_days_target": 20,
+      "size_pct": 13.7,
+      "ml_score": 57.9,
+      "val_auc": 0.478,
+      "strategy": "Bollinger Bands",
+      "tier": "A",
+      "score": 62,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 24.9,
+      "checkpoints": {
+        "4": 1.015
+      },
+      "exit_date": "2026-12-09",
+      "exit_price": 80.14,
+      "days_held": 5,
+      "pnl_pct": -1.957,
+      "peak_pnl_pct": 2.006,
+      "win": false,
+      "exit_reason": "SIGNAL_REVERSAL",
+      "reversal_verdict": "ML HOLD"
     }
   ],
   "metadata": {
     "run": 5,
     "label": "All 5 Ideas: Stop + No MACD + Day-10 Cut + MA50 + ML Off (Run 5)",
     "created": "2026-06-13",
-    "total_logged": 151,
+    "total_logged": 154,
     "config": {
       "stop_loss_pct": 8.0,
       "take_profit_pct": 15.0,
