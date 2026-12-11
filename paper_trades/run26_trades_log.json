@@ -15,14 +15,30 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 22.3,
-      "current_price": 62370.0,
-      "unrealised_pnl_pct": 4.124,
-      "days_held": 11,
+      "current_price": 63230.0,
+      "unrealised_pnl_pct": 5.559,
+      "days_held": 12,
       "peak_pnl_pct": 6.26,
       "checkpoints": {
         "4": 0.918,
         "10": 5.526
       }
+    },
+    {
+      "asset": "4751.T",
+      "market": "JPX",
+      "entry_date": "2026-12-11",
+      "entry_price": 1290.5,
+      "hold_days_target": 20,
+      "size_pct": 8.0,
+      "ml_score": 85.4,
+      "val_auc": 0.547,
+      "strategy": "Mean Reversion",
+      "tier": "B",
+      "score": 40,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 27.7
     }
   ],
   "closed": [
@@ -444,7 +460,7 @@
     "run": 26,
     "label": "Volume Surge + Proven Winners: Block 4 Losers + Vol\u22651.5\u00d7, ML\u226575 (Run 26)",
     "created": "2026-07-16",
-    "total_logged": 17,
+    "total_logged": 18,
     "config": {
       "stop_loss_pct": 8.0,
       "take_profit_pct": 15.0,

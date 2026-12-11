@@ -1,30 +1,6 @@
 {
   "open": [
     {
-      "asset": "9843.T",
-      "market": "JPX",
-      "entry_date": "2026-11-12",
-      "entry_price": 3426.0,
-      "hold_days_target": 20,
-      "size_pct": 4.5,
-      "ml_score": 78.7,
-      "val_auc": 0.496,
-      "strategy": "MACD",
-      "tier": "B",
-      "score": 41,
-      "p7_verdict": "TRADE",
-      "adaptive_throttled": false,
-      "spy_adx_at_entry": 14.6,
-      "current_price": 3491.0,
-      "unrealised_pnl_pct": 1.897,
-      "days_held": 19,
-      "peak_pnl_pct": 9.545,
-      "checkpoints": {
-        "4": 6.013,
-        "10": 9.545
-      }
-    },
-    {
       "asset": "CTAS",
       "market": "US",
       "entry_date": "2026-11-19",
@@ -63,10 +39,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 19.2,
-      "current_price": 31970.0,
-      "unrealised_pnl_pct": 7.516,
-      "days_held": 13,
-      "peak_pnl_pct": 7.516,
+      "current_price": 32430.0,
+      "unrealised_pnl_pct": 9.063,
+      "days_held": 14,
+      "peak_pnl_pct": 9.063,
       "checkpoints": {
         "4": 4.893,
         "10": 3.918
@@ -92,6 +68,22 @@
       "days_held": 3,
       "peak_pnl_pct": 2.365,
       "checkpoints": {}
+    },
+    {
+      "asset": "9843.T",
+      "market": "JPX",
+      "entry_date": "2026-12-11",
+      "entry_price": 3588.0,
+      "hold_days_target": 20,
+      "size_pct": 4.1,
+      "ml_score": 79.3,
+      "val_auc": 0.465,
+      "strategy": "MACD",
+      "tier": "B",
+      "score": 40,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 27.7
     }
   ],
   "closed": [
@@ -1776,13 +1768,40 @@
         "4": 3.33,
         "10": 1.541
       }
+    },
+    {
+      "asset": "9843.T",
+      "market": "JPX",
+      "entry_date": "2026-11-12",
+      "entry_price": 3426.0,
+      "hold_days_target": 20,
+      "size_pct": 4.5,
+      "ml_score": 78.7,
+      "val_auc": 0.496,
+      "strategy": "MACD",
+      "tier": "B",
+      "score": 41,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 14.6,
+      "exit_date": "2026-12-10",
+      "exit_price": 3588.0,
+      "days_held": 20,
+      "pnl_pct": 4.729,
+      "peak_pnl_pct": 9.545,
+      "win": true,
+      "exit_reason": "HOLD_COMPLETE",
+      "checkpoints": {
+        "4": 6.013,
+        "10": 9.545
+      }
     }
   ],
   "metadata": {
     "run": 39,
     "label": "Family B: Momentum/Breakout Only \u2014 MACD, Donchian, Vol Break, BB Squeeze, Gap Mom (Run 39)",
     "created": "2026-07-20",
-    "total_logged": 69,
+    "total_logged": 70,
     "config": {
       "stop_loss_pct": 8.0,
       "take_profit_pct": 15.0,
