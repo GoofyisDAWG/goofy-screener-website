@@ -1,5 +1,22 @@
 {
-  "open": [],
+  "open": [
+    {
+      "asset": "6503.T",
+      "market": "JPX",
+      "entry_date": "2026-12-12",
+      "entry_price": 4735.0,
+      "hold_days_target": 20,
+      "size_pct": NaN,
+      "ml_score": 87.2,
+      "val_auc": 0.468,
+      "strategy": "RSI",
+      "tier": "S",
+      "score": 63,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 29.4
+    }
+  ],
   "closed": [
     {
       "asset": "9531.T",
@@ -60,7 +77,7 @@
     "run": 55,
     "label": "Ultra Concentrated \u2014 Tier S only, all markets, ML\u226585, max 8 positions (Run 55)",
     "created": "2026-07-31",
-    "total_logged": 2,
+    "total_logged": 3,
     "config": {
       "stop_loss_pct": 8.0,
       "take_profit_pct": 15.0,
