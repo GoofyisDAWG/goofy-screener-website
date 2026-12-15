@@ -1,5 +1,22 @@
 {
-  "open": [],
+  "open": [
+    {
+      "asset": "PM",
+      "market": "US",
+      "entry_date": "2026-12-15",
+      "entry_price": 181.98,
+      "hold_days_target": 20,
+      "size_pct": NaN,
+      "ml_score": 86.9,
+      "val_auc": 0.503,
+      "strategy": "RSI",
+      "tier": "S",
+      "score": 82,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 30.8
+    }
+  ],
   "closed": [
     {
       "asset": "JPM",
@@ -297,7 +314,7 @@
     "run": 59,
     "label": "Concentrated US Quality \u2014 US only, Fund gate, ML\u226580, Tier S+A, max 10 (Run 59)",
     "created": "2026-07-31",
-    "total_logged": 11,
+    "total_logged": 12,
     "config": {
       "stop_loss_pct": 8.0,
       "take_profit_pct": 15.0,
