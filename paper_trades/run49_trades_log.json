@@ -1,5 +1,22 @@
 {
-  "open": [],
+  "open": [
+    {
+      "asset": "4151.T",
+      "market": "JPX",
+      "entry_date": "2026-12-16",
+      "entry_price": 2623.0,
+      "hold_days_target": 20,
+      "size_pct": 9.1,
+      "ml_score": 85.3,
+      "val_auc": 0.487,
+      "strategy": "Bollinger Bands",
+      "tier": "B",
+      "score": 41,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 32.0
+    }
+  ],
   "closed": [
     {
       "asset": "1928.T",
@@ -235,7 +252,7 @@
     "run": 49,
     "label": "BB Rehab: Bollinger Bands ONLY + MA200 Trend Filter \u2014 can BB work in uptrends? (Run 49)",
     "created": "2026-07-29",
-    "total_logged": 9,
+    "total_logged": 10,
     "config": {
       "stop_loss_pct": 8.0,
       "take_profit_pct": 15.0,
