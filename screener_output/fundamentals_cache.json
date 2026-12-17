@@ -6,7 +6,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-16T19:57:26.462955"
+    "fetched_at": "2026-12-17T16:02:01.486810"
   },
   "QQQ": {
     "ticker": "QQQ",
@@ -15,7 +15,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-16T19:57:26.462995"
+    "fetched_at": "2026-12-17T16:02:01.486814"
   },
   "GLD": {
     "ticker": "GLD",
@@ -24,7 +24,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-16T19:57:26.463002"
+    "fetched_at": "2026-12-17T16:02:01.486816"
   },
   "TLT": {
     "ticker": "TLT",
@@ -33,7 +33,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-16T19:57:26.463008"
+    "fetched_at": "2026-12-17T16:02:01.486817"
   },
   "IWM": {
     "ticker": "IWM",
@@ -42,7 +42,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-16T19:57:26.463014"
+    "fetched_at": "2026-12-17T16:02:01.486819"
   },
   "IOZ.AX": {
     "ticker": "IOZ.AX",
@@ -51,7 +51,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-16T19:58:07.396966"
+    "fetched_at": "2026-12-17T16:02:01.487078"
   },
   "STW.AX": {
     "ticker": "STW.AX",
@@ -60,7 +60,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-16T19:58:07.397003"
+    "fetched_at": "2026-12-17T16:02:01.487081"
   },
   "VAS.AX": {
     "ticker": "VAS.AX",
@@ -69,7 +69,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-16T19:58:07.397009"
+    "fetched_at": "2026-12-17T16:02:01.487082"
   },
   "1321.T": {
     "ticker": "1321.T",
@@ -78,7 +78,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-16T19:59:09.804525"
+    "fetched_at": "2026-12-17T16:02:01.487544"
   },
   "1306.T": {
     "ticker": "1306.T",
@@ -87,7 +87,7 @@
     "max": 6,
     "breakdown": {},
     "is_etf": true,
-    "fetched_at": "2026-12-16T19:59:09.804561"
+    "fetched_at": "2026-12-17T16:02:01.487547"
   },
   "AAPL": {
     "ticker": "AAPL",
