@@ -15,12 +15,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.6,
-      "current_price": 146.56,
-      "unrealised_pnl_pct": -1.459,
-      "days_held": 9,
+      "current_price": 145.92,
+      "unrealised_pnl_pct": -1.889,
+      "days_held": 10,
       "peak_pnl_pct": 2.232,
       "checkpoints": {
-        "4": 0.74
+        "4": 0.74,
+        "10": -1.889
       }
     },
     {
@@ -38,10 +39,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 25.6,
-      "current_price": 63230.0,
-      "unrealised_pnl_pct": 4.495,
-      "days_held": 7,
-      "peak_pnl_pct": 4.495,
+      "current_price": 64950.0,
+      "unrealised_pnl_pct": 7.338,
+      "days_held": 8,
+      "peak_pnl_pct": 7.338,
       "checkpoints": {
         "4": -0.132
       }
@@ -61,12 +62,12 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 27.7,
-      "current_price": 66.55,
-      "unrealised_pnl_pct": -0.553,
-      "days_held": 4,
-      "peak_pnl_pct": 2.122,
+      "current_price": 68.79,
+      "unrealised_pnl_pct": 2.794,
+      "days_held": 5,
+      "peak_pnl_pct": 2.794,
       "checkpoints": {
-        "4": -0.553
+        "4": 0.687
       }
     },
     {
@@ -84,10 +85,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 29.4,
-      "current_price": 4853.0,
-      "unrealised_pnl_pct": 2.492,
-      "days_held": 2,
-      "peak_pnl_pct": 2.598,
+      "current_price": 4942.0,
+      "unrealised_pnl_pct": 4.372,
+      "days_held": 3,
+      "peak_pnl_pct": 4.372,
       "checkpoints": {}
     },
     {
@@ -105,10 +106,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 30.8,
-      "current_price": 177.25,
-      "unrealised_pnl_pct": -1.801,
-      "days_held": 2,
-      "peak_pnl_pct": 0.0,
+      "current_price": 181.67,
+      "unrealised_pnl_pct": 0.648,
+      "days_held": 3,
+      "peak_pnl_pct": 0.648,
       "checkpoints": {}
     }
   ],
