@@ -15,13 +15,29 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 27.0,
-      "current_price": 3273.0,
-      "unrealised_pnl_pct": -2.821,
-      "days_held": 6,
+      "current_price": 3314.0,
+      "unrealised_pnl_pct": -1.603,
+      "days_held": 7,
       "peak_pnl_pct": 2.435,
       "checkpoints": {
         "4": 1.811
       }
+    },
+    {
+      "asset": "7741.T",
+      "market": "JPX",
+      "entry_date": "2026-12-21",
+      "entry_price": 24910.0,
+      "hold_days_target": 20,
+      "size_pct": 3.0,
+      "ml_score": 92.3,
+      "val_auc": 0.536,
+      "strategy": "Mean Reversion",
+      "tier": "B",
+      "score": 32,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 29.3
     }
   ],
   "closed": [
@@ -997,7 +1013,7 @@
     "run": 46,
     "label": "Extreme Conviction: All Strategies, ML\u226590, Wide Stop (Run 46)",
     "created": "2026-07-20",
-    "total_logged": 39,
+    "total_logged": 40,
     "config": {
       "stop_loss_pct": 8.0,
       "take_profit_pct": 15.0,

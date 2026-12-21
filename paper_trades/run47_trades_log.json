@@ -15,10 +15,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 22.3,
-      "current_price": 64950.0,
-      "unrealised_pnl_pct": 8.431,
-      "days_held": 17,
-      "peak_pnl_pct": 8.431,
+      "current_price": 65500.0,
+      "unrealised_pnl_pct": 9.349,
+      "days_held": 18,
+      "peak_pnl_pct": 9.349,
       "checkpoints": {
         "4": 0.918,
         "10": 5.526
@@ -39,9 +39,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 27.7,
-      "current_price": 1224.5,
-      "unrealised_pnl_pct": -3.998,
-      "days_held": 4,
+      "current_price": 1226.0,
+      "unrealised_pnl_pct": -3.881,
+      "days_held": 5,
       "peak_pnl_pct": 0.666,
       "checkpoints": {
         "4": -3.998
@@ -62,17 +62,19 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 30.8,
-      "current_price": 181.67,
-      "unrealised_pnl_pct": 0.648,
-      "days_held": 3,
-      "peak_pnl_pct": 0.648,
-      "checkpoints": {}
+      "current_price": 180.54,
+      "unrealised_pnl_pct": 0.022,
+      "days_held": 4,
+      "peak_pnl_pct": 0.244,
+      "checkpoints": {
+        "4": 0.022
+      }
     },
     {
       "asset": "RIO.AX",
       "market": "ASX",
       "entry_date": "2026-12-18",
-      "entry_price": 145.92,
+      "entry_price": 146.85,
       "hold_days_target": 20,
       "size_pct": 22.1,
       "ml_score": 77.4,
@@ -82,13 +84,18 @@
       "score": 66,
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
-      "spy_adx_at_entry": 32.0
+      "spy_adx_at_entry": 32.0,
+      "current_price": 149.01,
+      "unrealised_pnl_pct": 1.471,
+      "days_held": 1,
+      "peak_pnl_pct": 1.471,
+      "checkpoints": {}
     },
     {
       "asset": "6503.T",
       "market": "JPX",
       "entry_date": "2026-12-18",
-      "entry_price": 4942.0,
+      "entry_price": 4983.0,
       "hold_days_target": 20,
       "size_pct": NaN,
       "ml_score": 80.9,
@@ -98,7 +105,12 @@
       "score": 63,
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
-      "spy_adx_at_entry": 32.0
+      "spy_adx_at_entry": 32.0,
+      "current_price": null,
+      "unrealised_pnl_pct": null,
+      "days_held": 1,
+      "peak_pnl_pct": 0.0,
+      "checkpoints": {}
     }
   ],
   "closed": [
