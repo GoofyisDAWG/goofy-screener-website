@@ -15,9 +15,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.8,
-      "current_price": 341.6601,
-      "unrealised_pnl_pct": -1.217,
-      "days_held": 11,
+      "current_price": 341.0901,
+      "unrealised_pnl_pct": -1.382,
+      "days_held": 12,
       "peak_pnl_pct": 2.365,
       "checkpoints": {
         "4": -1.284,
@@ -39,9 +39,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 27.7,
-      "current_price": 3348.0,
-      "unrealised_pnl_pct": -4.397,
-      "days_held": 5,
+      "current_price": 3302.0,
+      "unrealised_pnl_pct": -5.711,
+      "days_held": 6,
       "peak_pnl_pct": 0.0,
       "checkpoints": {
         "4": -4.169
@@ -62,10 +62,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 32.0,
-      "current_price": 7353.0,
-      "unrealised_pnl_pct": 5.692,
-      "days_held": 2,
-      "peak_pnl_pct": 5.692,
+      "current_price": 7576.0,
+      "unrealised_pnl_pct": 8.898,
+      "days_held": 3,
+      "peak_pnl_pct": 8.898,
       "checkpoints": {}
     },
     {
@@ -83,9 +83,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 33.6,
-      "current_price": 224.11,
-      "unrealised_pnl_pct": -0.568,
-      "days_held": 2,
+      "current_price": 224.46,
+      "unrealised_pnl_pct": -0.413,
+      "days_held": 3,
       "peak_pnl_pct": 0.0,
       "checkpoints": {}
     },
@@ -93,7 +93,7 @@
       "asset": "9766.T",
       "market": "JPX",
       "entry_date": "2026-12-21",
-      "entry_price": 31510.0,
+      "entry_price": 32100.0,
       "hold_days_target": 20,
       "size_pct": 4.7,
       "ml_score": 79.5,
@@ -103,7 +103,12 @@
       "score": 55,
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
-      "spy_adx_at_entry": 29.3
+      "spy_adx_at_entry": 29.3,
+      "current_price": null,
+      "unrealised_pnl_pct": null,
+      "days_held": 1,
+      "peak_pnl_pct": 0.0,
+      "checkpoints": {}
     }
   ],
   "closed": [

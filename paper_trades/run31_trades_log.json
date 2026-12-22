@@ -15,36 +15,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.2,
-      "current_price": 1226.0,
-      "unrealised_pnl_pct": -6.054,
-      "days_held": 17,
+      "current_price": 1236.5,
+      "unrealised_pnl_pct": -5.249,
+      "days_held": 18,
       "peak_pnl_pct": 3.448,
       "checkpoints": {
         "4": 2.069,
         "10": -0.268
-      }
-    },
-    {
-      "asset": "PM",
-      "market": "US",
-      "entry_date": "2026-12-15",
-      "entry_price": 180.5,
-      "hold_days_target": 20,
-      "size_pct": NaN,
-      "ml_score": 86.9,
-      "val_auc": 0.503,
-      "strategy": "RSI",
-      "tier": "S",
-      "score": 82,
-      "p7_verdict": "TRADE",
-      "adaptive_throttled": false,
-      "spy_adx_at_entry": 30.8,
-      "current_price": 180.54,
-      "unrealised_pnl_pct": 0.022,
-      "days_held": 4,
-      "peak_pnl_pct": 0.244,
-      "checkpoints": {
-        "4": 0.022
       }
     },
     {
@@ -62,10 +39,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 32.0,
-      "current_price": null,
-      "unrealised_pnl_pct": null,
+      "current_price": 3440.0,
+      "unrealised_pnl_pct": 3.802,
       "days_held": 1,
-      "peak_pnl_pct": 0.0,
+      "peak_pnl_pct": 3.802,
       "checkpoints": {}
     }
   ],
@@ -582,6 +559,33 @@
         "4": 2.393,
         "10": 6.017
       }
+    },
+    {
+      "asset": "PM",
+      "market": "US",
+      "entry_date": "2026-12-15",
+      "entry_price": 180.5,
+      "hold_days_target": 20,
+      "size_pct": NaN,
+      "ml_score": 86.9,
+      "val_auc": 0.503,
+      "strategy": "RSI",
+      "tier": "S",
+      "score": 82,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 30.8,
+      "checkpoints": {
+        "4": 0.1
+      },
+      "exit_date": "2026-12-22",
+      "exit_price": 182.46,
+      "days_held": 5,
+      "pnl_pct": 1.086,
+      "peak_pnl_pct": 1.086,
+      "win": true,
+      "exit_reason": "SIGNAL_REVERSAL",
+      "reversal_verdict": "ML HOLD"
     }
   ],
   "metadata": {

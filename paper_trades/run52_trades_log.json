@@ -1,29 +1,5 @@
 {
-  "open": [
-    {
-      "asset": "PM",
-      "market": "US",
-      "entry_date": "2026-12-15",
-      "entry_price": 180.5,
-      "hold_days_target": 20,
-      "size_pct": NaN,
-      "ml_score": 86.9,
-      "val_auc": 0.503,
-      "strategy": "RSI",
-      "tier": "S",
-      "score": 82,
-      "p7_verdict": "TRADE",
-      "adaptive_throttled": false,
-      "spy_adx_at_entry": 30.8,
-      "current_price": 180.54,
-      "unrealised_pnl_pct": 0.022,
-      "days_held": 4,
-      "peak_pnl_pct": 0.244,
-      "checkpoints": {
-        "4": 0.022
-      }
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "asset": "JPM",
@@ -313,6 +289,33 @@
       "pnl_pct": -0.308,
       "peak_pnl_pct": 1.367,
       "win": false,
+      "exit_reason": "SIGNAL_REVERSAL",
+      "reversal_verdict": "ML HOLD"
+    },
+    {
+      "asset": "PM",
+      "market": "US",
+      "entry_date": "2026-12-15",
+      "entry_price": 180.5,
+      "hold_days_target": 20,
+      "size_pct": NaN,
+      "ml_score": 86.9,
+      "val_auc": 0.503,
+      "strategy": "RSI",
+      "tier": "S",
+      "score": 82,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 30.8,
+      "checkpoints": {
+        "4": 0.1
+      },
+      "exit_date": "2026-12-22",
+      "exit_price": 182.46,
+      "days_held": 5,
+      "pnl_pct": 1.086,
+      "peak_pnl_pct": 1.086,
+      "win": true,
       "exit_reason": "SIGNAL_REVERSAL",
       "reversal_verdict": "ML HOLD"
     }
