@@ -15,9 +15,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.6,
-      "current_price": 147.52,
-      "unrealised_pnl_pct": -0.814,
-      "days_held": 13,
+      "current_price": 147.82,
+      "unrealised_pnl_pct": -0.612,
+      "days_held": 14,
       "peak_pnl_pct": 2.232,
       "checkpoints": {
         "4": 0.74,
@@ -39,10 +39,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 25.6,
-      "current_price": 5146.0,
-      "unrealised_pnl_pct": 4.107,
-      "days_held": 10,
-      "peak_pnl_pct": 4.107,
+      "current_price": 5303.0,
+      "unrealised_pnl_pct": 7.283,
+      "days_held": 11,
+      "peak_pnl_pct": 7.283,
       "checkpoints": {
         "4": -4.208,
         "10": 4.107
@@ -63,9 +63,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 25.6,
-      "current_price": 5643.0,
-      "unrealised_pnl_pct": -1.121,
-      "days_held": 10,
+      "current_price": 5540.0,
+      "unrealised_pnl_pct": -2.926,
+      "days_held": 11,
       "peak_pnl_pct": 1.332,
       "checkpoints": {
         "4": -4.223,
@@ -87,35 +87,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 27.0,
-      "current_price": 67.975,
-      "unrealised_pnl_pct": -0.213,
-      "days_held": 9,
+      "current_price": 68.24,
+      "unrealised_pnl_pct": 0.176,
+      "days_held": 10,
       "peak_pnl_pct": 0.94,
       "checkpoints": {
-        "4": -2.848
-      }
-    },
-    {
-      "asset": "7203.T",
-      "market": "JPX",
-      "entry_date": "2026-12-09",
-      "entry_price": 3368.0,
-      "hold_days_target": 20,
-      "size_pct": 10.8,
-      "ml_score": 91.1,
-      "val_auc": 0.511,
-      "strategy": "RSI",
-      "tier": "B",
-      "score": 59,
-      "p7_verdict": "TRADE",
-      "adaptive_throttled": false,
-      "spy_adx_at_entry": 27.0,
-      "current_price": 3440.0,
-      "unrealised_pnl_pct": 2.138,
-      "days_held": 8,
-      "peak_pnl_pct": 2.435,
-      "checkpoints": {
-        "4": 1.811
+        "4": -2.848,
+        "10": 0.176
       }
     },
     {
@@ -133,9 +111,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 29.4,
-      "current_price": 119.185,
-      "unrealised_pnl_pct": 9.014,
-      "days_held": 6,
+      "current_price": 118.98,
+      "unrealised_pnl_pct": 8.826,
+      "days_held": 7,
       "peak_pnl_pct": 9.156,
       "checkpoints": {
         "4": 9.0
@@ -156,9 +134,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 29.4,
-      "current_price": 4337.0,
-      "unrealised_pnl_pct": 4.405,
-      "days_held": 5,
+      "current_price": 4287.0,
+      "unrealised_pnl_pct": 3.202,
+      "days_held": 6,
       "peak_pnl_pct": 4.405,
       "checkpoints": {
         "4": 2.046
@@ -179,10 +157,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 29.3,
-      "current_price": 116.29,
-      "unrealised_pnl_pct": 1.166,
-      "days_held": 1,
-      "peak_pnl_pct": 1.166,
+      "current_price": 116.35,
+      "unrealised_pnl_pct": 1.218,
+      "days_held": 2,
+      "peak_pnl_pct": 1.218,
       "checkpoints": {}
     },
     {
@@ -200,8 +178,8 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 29.3,
-      "current_price": null,
-      "unrealised_pnl_pct": null,
+      "current_price": 24955.0,
+      "unrealised_pnl_pct": -0.894,
       "days_held": 1,
       "peak_pnl_pct": 0.0,
       "checkpoints": {}
@@ -210,7 +188,7 @@
       "asset": "4751.T",
       "market": "JPX",
       "entry_date": "2026-12-22",
-      "entry_price": 1236.5,
+      "entry_price": 1252.5,
       "hold_days_target": 20,
       "size_pct": 8.9,
       "ml_score": 86.4,
@@ -220,7 +198,12 @@
       "score": 38,
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
-      "spy_adx_at_entry": 27.6
+      "spy_adx_at_entry": 27.6,
+      "current_price": null,
+      "unrealised_pnl_pct": null,
+      "days_held": 1,
+      "peak_pnl_pct": 0.0,
+      "checkpoints": {}
     }
   ],
   "closed": [
@@ -2114,6 +2097,33 @@
       "days_held": 5,
       "pnl_pct": 1.086,
       "peak_pnl_pct": 1.086,
+      "win": true,
+      "exit_reason": "SIGNAL_REVERSAL",
+      "reversal_verdict": "ML HOLD"
+    },
+    {
+      "asset": "7203.T",
+      "market": "JPX",
+      "entry_date": "2026-12-09",
+      "entry_price": 3368.0,
+      "hold_days_target": 20,
+      "size_pct": 10.8,
+      "ml_score": 91.1,
+      "val_auc": 0.511,
+      "strategy": "RSI",
+      "tier": "B",
+      "score": 59,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 27.0,
+      "checkpoints": {
+        "4": 1.811
+      },
+      "exit_date": "2026-12-23",
+      "exit_price": 3573.0,
+      "days_held": 10,
+      "pnl_pct": 6.087,
+      "peak_pnl_pct": 6.087,
       "win": true,
       "exit_reason": "SIGNAL_REVERSAL",
       "reversal_verdict": "ML HOLD"

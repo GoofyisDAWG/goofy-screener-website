@@ -15,11 +15,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 32.0,
-      "current_price": 2603.5,
-      "unrealised_pnl_pct": 0.813,
-      "days_held": 3,
+      "current_price": 2627.0,
+      "unrealised_pnl_pct": 1.723,
+      "days_held": 4,
       "peak_pnl_pct": 1.781,
-      "checkpoints": {}
+      "checkpoints": {
+        "4": 1.723
+      }
     },
     {
       "asset": "CL",
@@ -36,11 +38,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 33.6,
-      "current_price": 95.68,
-      "unrealised_pnl_pct": 1.517,
-      "days_held": 3,
-      "peak_pnl_pct": 1.517,
-      "checkpoints": {}
+      "current_price": 96.07,
+      "unrealised_pnl_pct": 1.931,
+      "days_held": 4,
+      "peak_pnl_pct": 1.931,
+      "checkpoints": {
+        "4": 1.931
+      }
     }
   ],
   "closed": [

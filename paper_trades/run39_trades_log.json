@@ -15,9 +15,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.8,
-      "current_price": 341.0901,
+      "current_price": 341.09,
       "unrealised_pnl_pct": -1.382,
-      "days_held": 12,
+      "days_held": 13,
       "peak_pnl_pct": 2.365,
       "checkpoints": {
         "4": -1.284,
@@ -39,34 +39,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 27.7,
-      "current_price": 3302.0,
-      "unrealised_pnl_pct": -5.711,
-      "days_held": 6,
+      "current_price": 3286.0,
+      "unrealised_pnl_pct": -6.168,
+      "days_held": 7,
       "peak_pnl_pct": 0.0,
       "checkpoints": {
         "4": -4.169
       }
-    },
-    {
-      "asset": "8411.T",
-      "market": "JPX",
-      "entry_date": "2026-12-16",
-      "entry_price": 6957.0,
-      "hold_days_target": 20,
-      "size_pct": 0.8,
-      "ml_score": 63.9,
-      "val_auc": 0.573,
-      "strategy": "MACD",
-      "tier": "B",
-      "score": 36,
-      "p7_verdict": "TRADE",
-      "adaptive_throttled": false,
-      "spy_adx_at_entry": 32.0,
-      "current_price": 7576.0,
-      "unrealised_pnl_pct": 8.898,
-      "days_held": 3,
-      "peak_pnl_pct": 8.898,
-      "checkpoints": {}
     },
     {
       "asset": "CTAS",
@@ -83,11 +62,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 33.6,
-      "current_price": 224.46,
-      "unrealised_pnl_pct": -0.413,
-      "days_held": 3,
-      "peak_pnl_pct": 0.0,
-      "checkpoints": {}
+      "current_price": 225.7475,
+      "unrealised_pnl_pct": 0.159,
+      "days_held": 4,
+      "peak_pnl_pct": 0.159,
+      "checkpoints": {
+        "4": 0.159
+      }
     },
     {
       "asset": "9766.T",
@@ -104,10 +85,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 29.3,
-      "current_price": null,
-      "unrealised_pnl_pct": null,
+      "current_price": 32600.0,
+      "unrealised_pnl_pct": 1.558,
       "days_held": 1,
-      "peak_pnl_pct": 0.0,
+      "peak_pnl_pct": 1.558,
       "checkpoints": {}
     }
   ],
@@ -1898,6 +1879,33 @@
         "4": 4.893,
         "10": 3.918
       }
+    },
+    {
+      "asset": "8411.T",
+      "market": "JPX",
+      "entry_date": "2026-12-16",
+      "entry_price": 6957.0,
+      "hold_days_target": 20,
+      "size_pct": 0.8,
+      "ml_score": 63.9,
+      "val_auc": 0.573,
+      "strategy": "MACD",
+      "tier": "B",
+      "score": 36,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 32.0,
+      "checkpoints": {
+        "4": 8.61
+      },
+      "exit_date": "2026-12-23",
+      "exit_price": 7556.0,
+      "days_held": 5,
+      "pnl_pct": 8.61,
+      "peak_pnl_pct": 8.898,
+      "win": true,
+      "exit_reason": "SIGNAL_REVERSAL",
+      "reversal_verdict": "STAND DOWN"
     }
   ],
   "metadata": {
