@@ -1,30 +1,6 @@
 {
   "open": [
     {
-      "asset": "4751.T",
-      "market": "JPX",
-      "entry_date": "2026-11-25",
-      "entry_price": 1305.0,
-      "hold_days_target": 20,
-      "size_pct": 5.8,
-      "ml_score": 84.6,
-      "val_auc": 0.579,
-      "strategy": "Mean Reversion",
-      "tier": "B",
-      "score": 41,
-      "p7_verdict": "TRADE",
-      "adaptive_throttled": false,
-      "spy_adx_at_entry": 24.2,
-      "current_price": 1252.5,
-      "unrealised_pnl_pct": -4.023,
-      "days_held": 19,
-      "peak_pnl_pct": 3.448,
-      "checkpoints": {
-        "4": 2.069,
-        "10": -0.268
-      }
-    },
-    {
       "asset": "7741.T",
       "market": "JPX",
       "entry_date": "2026-12-09",
@@ -39,12 +15,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 27.0,
-      "current_price": 24955.0,
-      "unrealised_pnl_pct": 0.645,
-      "days_held": 9,
+      "current_price": 24680.0,
+      "unrealised_pnl_pct": -0.464,
+      "days_held": 10,
       "peak_pnl_pct": 1.553,
       "checkpoints": {
-        "4": -0.444
+        "4": -0.444,
+        "10": -0.464
       }
     },
     {
@@ -62,10 +39,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 32.0,
-      "current_price": 3573.0,
-      "unrealised_pnl_pct": 7.815,
-      "days_held": 2,
-      "peak_pnl_pct": 7.815,
+      "current_price": 3595.0,
+      "unrealised_pnl_pct": 8.479,
+      "days_held": 3,
+      "peak_pnl_pct": 8.479,
       "checkpoints": {}
     },
     {
@@ -83,9 +60,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 32.0,
-      "current_price": 5303.0,
-      "unrealised_pnl_pct": 6.422,
-      "days_held": 2,
+      "current_price": 5276.0,
+      "unrealised_pnl_pct": 5.88,
+      "days_held": 3,
       "peak_pnl_pct": 6.422,
       "checkpoints": {}
     }
@@ -780,6 +757,33 @@
       "win": true,
       "exit_reason": "SIGNAL_REVERSAL",
       "reversal_verdict": "ML HOLD"
+    },
+    {
+      "asset": "4751.T",
+      "market": "JPX",
+      "entry_date": "2026-11-25",
+      "entry_price": 1305.0,
+      "hold_days_target": 20,
+      "size_pct": 5.8,
+      "ml_score": 84.6,
+      "val_auc": 0.579,
+      "strategy": "Mean Reversion",
+      "tier": "B",
+      "score": 41,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 24.2,
+      "exit_date": "2026-12-23",
+      "exit_price": 1249.0,
+      "days_held": 20,
+      "pnl_pct": -4.291,
+      "peak_pnl_pct": 3.448,
+      "win": false,
+      "exit_reason": "HOLD_COMPLETE",
+      "checkpoints": {
+        "4": 2.069,
+        "10": -0.268
+      }
     }
   ],
   "metadata": {

@@ -15,9 +15,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.6,
-      "current_price": 147.82,
-      "unrealised_pnl_pct": -0.612,
-      "days_held": 14,
+      "current_price": 149.2,
+      "unrealised_pnl_pct": 0.316,
+      "days_held": 15,
       "peak_pnl_pct": 2.232,
       "checkpoints": {
         "4": 0.74,
@@ -39,9 +39,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 25.6,
-      "current_price": 5540.0,
-      "unrealised_pnl_pct": -2.926,
-      "days_held": 11,
+      "current_price": 5513.0,
+      "unrealised_pnl_pct": -3.399,
+      "days_held": 12,
       "peak_pnl_pct": 1.332,
       "checkpoints": {
         "4": -4.223,
@@ -63,10 +63,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 27.7,
-      "current_price": 68.24,
-      "unrealised_pnl_pct": 1.973,
-      "days_held": 8,
-      "peak_pnl_pct": 2.75,
+      "current_price": 69.0,
+      "unrealised_pnl_pct": 3.108,
+      "days_held": 9,
+      "peak_pnl_pct": 3.108,
       "checkpoints": {
         "4": 0.687
       }
@@ -86,9 +86,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 29.4,
-      "current_price": 118.98,
-      "unrealised_pnl_pct": 8.826,
-      "days_held": 7,
+      "current_price": 117.98,
+      "unrealised_pnl_pct": 7.912,
+      "days_held": 8,
       "peak_pnl_pct": 9.156,
       "checkpoints": {
         "4": 9.0
@@ -109,9 +109,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 29.4,
-      "current_price": 5303.0,
-      "unrealised_pnl_pct": 11.996,
-      "days_held": 6,
+      "current_price": 5276.0,
+      "unrealised_pnl_pct": 11.426,
+      "days_held": 7,
       "peak_pnl_pct": 11.996,
       "checkpoints": {
         "4": 5.238
@@ -132,10 +132,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 30.8,
-      "current_price": 35.025,
-      "unrealised_pnl_pct": 2.114,
-      "days_held": 6,
-      "peak_pnl_pct": 4.082,
+      "current_price": 36.32,
+      "unrealised_pnl_pct": 5.889,
+      "days_held": 7,
+      "peak_pnl_pct": 5.889,
       "checkpoints": {
         "4": 1.05
       }
@@ -155,9 +155,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 30.8,
-      "current_price": 4104.0,
-      "unrealised_pnl_pct": 7.717,
-      "days_held": 5,
+      "current_price": 4049.0,
+      "unrealised_pnl_pct": 6.273,
+      "days_held": 6,
       "peak_pnl_pct": 8.241,
       "checkpoints": {
         "4": 8.241
@@ -178,9 +178,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 29.3,
-      "current_price": 24955.0,
-      "unrealised_pnl_pct": -0.894,
-      "days_held": 1,
+      "current_price": 24680.0,
+      "unrealised_pnl_pct": -1.986,
+      "days_held": 2,
       "peak_pnl_pct": 0.0,
       "checkpoints": {}
     },
@@ -199,11 +199,27 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 27.6,
-      "current_price": null,
-      "unrealised_pnl_pct": null,
+      "current_price": 1249.0,
+      "unrealised_pnl_pct": -0.279,
       "days_held": 1,
       "peak_pnl_pct": 0.0,
       "checkpoints": {}
+    },
+    {
+      "asset": "KLAC",
+      "market": "US",
+      "entry_date": "2026-12-24",
+      "entry_price": 140.26,
+      "hold_days_target": 20,
+      "size_pct": 4.3,
+      "ml_score": 82.8,
+      "val_auc": 0.448,
+      "strategy": "RSI",
+      "tier": "B",
+      "score": 58,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 24.3
     }
   ],
   "closed": [
@@ -2688,7 +2704,7 @@
     "run": 20,
     "label": "Winners Only: No MACD/BB/RSI-Div/RS, ML\u226575, Tiered Floor (Run 20)",
     "created": "2026-07-14",
-    "total_logged": 104,
+    "total_logged": 105,
     "config": {
       "stop_loss_pct": 8.0,
       "take_profit_pct": 15.0,
