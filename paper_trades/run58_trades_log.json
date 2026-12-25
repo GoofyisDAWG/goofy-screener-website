@@ -1,30 +1,6 @@
 {
   "open": [
     {
-      "asset": "6503.T",
-      "market": "JPX",
-      "entry_date": "2026-11-27",
-      "entry_price": 4678.0,
-      "hold_days_target": 20,
-      "size_pct": 10.6,
-      "ml_score": 87.3,
-      "val_auc": 0.465,
-      "strategy": "RSI",
-      "tier": "A",
-      "score": 55,
-      "p7_verdict": "TRADE",
-      "adaptive_throttled": false,
-      "spy_adx_at_entry": 24.9,
-      "current_price": 5276.0,
-      "unrealised_pnl_pct": 12.783,
-      "days_held": 18,
-      "peak_pnl_pct": 13.36,
-      "checkpoints": {
-        "4": 8.978,
-        "10": 1.218
-      }
-    },
-    {
       "asset": "RIO.AX",
       "market": "ASX",
       "entry_date": "2026-12-03",
@@ -63,9 +39,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 25.6,
-      "current_price": 64980.0,
-      "unrealised_pnl_pct": 7.387,
-      "days_held": 12,
+      "current_price": 65540.0,
+      "unrealised_pnl_pct": 8.313,
+      "days_held": 13,
       "peak_pnl_pct": 10.098,
       "checkpoints": {
         "4": -0.132,
@@ -775,6 +751,34 @@
       "win": true,
       "exit_reason": "SIGNAL_REVERSAL",
       "reversal_verdict": "ML HOLD"
+    },
+    {
+      "asset": "6503.T",
+      "market": "JPX",
+      "entry_date": "2026-11-27",
+      "entry_price": 4678.0,
+      "hold_days_target": 20,
+      "size_pct": 10.6,
+      "ml_score": 87.3,
+      "val_auc": 0.465,
+      "strategy": "RSI",
+      "tier": "A",
+      "score": 55,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 24.9,
+      "checkpoints": {
+        "4": 8.978,
+        "10": 1.218
+      },
+      "exit_date": "2026-12-25",
+      "exit_price": 5341.0,
+      "days_held": 20,
+      "pnl_pct": 14.173,
+      "peak_pnl_pct": 14.173,
+      "win": true,
+      "exit_reason": "SIGNAL_REVERSAL",
+      "reversal_verdict": "STAND DOWN"
     }
   ],
   "metadata": {

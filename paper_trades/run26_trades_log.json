@@ -15,9 +15,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 27.7,
-      "current_price": 1249.0,
-      "unrealised_pnl_pct": -2.078,
-      "days_held": 8,
+      "current_price": 1252.5,
+      "unrealised_pnl_pct": -1.803,
+      "days_held": 9,
       "peak_pnl_pct": 0.666,
       "checkpoints": {
         "4": -3.998
@@ -38,9 +38,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 30.8,
-      "current_price": 4049.0,
-      "unrealised_pnl_pct": 6.273,
-      "days_held": 6,
+      "current_price": 4124.0,
+      "unrealised_pnl_pct": 8.241,
+      "days_held": 7,
       "peak_pnl_pct": 8.241,
       "checkpoints": {
         "4": 8.241
@@ -68,50 +68,6 @@
       "checkpoints": {
         "4": 1.6
       }
-    },
-    {
-      "asset": "NST.AX",
-      "market": "ASX",
-      "entry_date": "2026-12-18",
-      "entry_price": 23.13,
-      "hold_days_target": 20,
-      "size_pct": 2.8,
-      "ml_score": 77.2,
-      "val_auc": 0.515,
-      "strategy": "RSI(2)",
-      "tier": "B",
-      "score": 31,
-      "p7_verdict": "TRADE",
-      "adaptive_throttled": false,
-      "spy_adx_at_entry": 32.0,
-      "current_price": 23.0,
-      "unrealised_pnl_pct": -0.562,
-      "days_held": 4,
-      "peak_pnl_pct": 0.0,
-      "checkpoints": {
-        "4": -0.562
-      }
-    },
-    {
-      "asset": "6503.T",
-      "market": "JPX",
-      "entry_date": "2026-12-18",
-      "entry_price": 4983.0,
-      "hold_days_target": 20,
-      "size_pct": NaN,
-      "ml_score": 80.9,
-      "val_auc": 0.469,
-      "strategy": "RSI",
-      "tier": "S",
-      "score": 63,
-      "p7_verdict": "TRADE",
-      "adaptive_throttled": false,
-      "spy_adx_at_entry": 32.0,
-      "current_price": 5276.0,
-      "unrealised_pnl_pct": 5.88,
-      "days_held": 3,
-      "peak_pnl_pct": 6.422,
-      "checkpoints": {}
     }
   ],
   "closed": [
@@ -581,6 +537,60 @@
         "4": 0.918,
         "10": 5.526
       }
+    },
+    {
+      "asset": "NST.AX",
+      "market": "ASX",
+      "entry_date": "2026-12-18",
+      "entry_price": 23.13,
+      "hold_days_target": 20,
+      "size_pct": 2.8,
+      "ml_score": 77.2,
+      "val_auc": 0.515,
+      "strategy": "RSI(2)",
+      "tier": "B",
+      "score": 31,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 32.0,
+      "checkpoints": {
+        "4": -0.562
+      },
+      "exit_date": "2026-12-25",
+      "exit_price": 23.0,
+      "days_held": 5,
+      "pnl_pct": -0.562,
+      "peak_pnl_pct": 0.0,
+      "win": false,
+      "exit_reason": "SIGNAL_REVERSAL",
+      "reversal_verdict": "STAND DOWN"
+    },
+    {
+      "asset": "6503.T",
+      "market": "JPX",
+      "entry_date": "2026-12-18",
+      "entry_price": 4983.0,
+      "hold_days_target": 20,
+      "size_pct": NaN,
+      "ml_score": 80.9,
+      "val_auc": 0.469,
+      "strategy": "RSI",
+      "tier": "S",
+      "score": 63,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 32.0,
+      "checkpoints": {
+        "4": 7.184
+      },
+      "exit_date": "2026-12-25",
+      "exit_price": 5341.0,
+      "days_held": 5,
+      "pnl_pct": 7.184,
+      "peak_pnl_pct": 7.184,
+      "win": true,
+      "exit_reason": "SIGNAL_REVERSAL",
+      "reversal_verdict": "STAND DOWN"
     }
   ],
   "metadata": {
