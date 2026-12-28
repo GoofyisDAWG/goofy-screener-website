@@ -39,10 +39,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 27.0,
-      "current_price": 69.17,
-      "unrealised_pnl_pct": 1.541,
-      "days_held": 11,
-      "peak_pnl_pct": 1.541,
+      "current_price": 69.8,
+      "unrealised_pnl_pct": 2.466,
+      "days_held": 13,
+      "peak_pnl_pct": 2.466,
       "checkpoints": {
         "4": -2.848,
         "10": 0.235
@@ -63,12 +63,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 29.4,
-      "current_price": 118.59,
-      "unrealised_pnl_pct": 8.47,
-      "days_held": 8,
+      "current_price": 117.27,
+      "unrealised_pnl_pct": 7.262,
+      "days_held": 10,
       "peak_pnl_pct": 9.156,
       "checkpoints": {
-        "4": 9.0
+        "4": 9.0,
+        "10": 7.262
       }
     },
     {
@@ -86,10 +87,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 30.8,
-      "current_price": 36.53,
-      "unrealised_pnl_pct": 6.501,
-      "days_held": 7,
-      "peak_pnl_pct": 6.501,
+      "current_price": 37.375,
+      "unrealised_pnl_pct": 8.965,
+      "days_held": 9,
+      "peak_pnl_pct": 8.965,
       "checkpoints": {
         "4": 1.05
       }
@@ -109,10 +110,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 30.8,
-      "current_price": 4124.0,
-      "unrealised_pnl_pct": 8.241,
-      "days_held": 7,
-      "peak_pnl_pct": 8.241,
+      "current_price": 4195.0,
+      "unrealised_pnl_pct": 10.105,
+      "days_held": 8,
+      "peak_pnl_pct": 10.105,
       "checkpoints": {
         "4": 8.241
       }
@@ -132,9 +133,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 32.0,
-      "current_price": 5512.0,
-      "unrealised_pnl_pct": -2.235,
-      "days_held": 4,
+      "current_price": 5483.0,
+      "unrealised_pnl_pct": -2.749,
+      "days_held": 5,
       "peak_pnl_pct": 0.089,
       "checkpoints": {
         "4": -2.235
@@ -155,10 +156,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 29.3,
-      "current_price": 117.86,
-      "unrealised_pnl_pct": 2.532,
-      "days_held": 3,
-      "peak_pnl_pct": 2.532,
+      "current_price": 118.04,
+      "unrealised_pnl_pct": 2.688,
+      "days_held": 5,
+      "peak_pnl_pct": 2.688,
       "checkpoints": {}
     },
     {
@@ -176,11 +177,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 29.3,
-      "current_price": 24740.0,
-      "unrealised_pnl_pct": -1.747,
-      "days_held": 3,
+      "current_price": 24925.0,
+      "unrealised_pnl_pct": -1.013,
+      "days_held": 4,
       "peak_pnl_pct": 0.0,
-      "checkpoints": {}
+      "checkpoints": {
+        "4": -1.013
+      }
     },
     {
       "asset": "4751.T",
@@ -197,9 +200,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 27.6,
-      "current_price": 1252.5,
-      "unrealised_pnl_pct": 0.0,
-      "days_held": 2,
+      "current_price": 1250.0,
+      "unrealised_pnl_pct": -0.2,
+      "days_held": 3,
       "peak_pnl_pct": 0.0,
       "checkpoints": {}
     },
@@ -218,11 +221,27 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.3,
-      "current_price": null,
-      "unrealised_pnl_pct": null,
-      "days_held": 1,
-      "peak_pnl_pct": 0.0,
+      "current_price": 140.71,
+      "unrealised_pnl_pct": 1.522,
+      "days_held": 2,
+      "peak_pnl_pct": 1.522,
       "checkpoints": {}
+    },
+    {
+      "asset": "6273.T",
+      "market": "JPX",
+      "entry_date": "2026-12-28",
+      "entry_price": 63370.0,
+      "hold_days_target": 20,
+      "size_pct": 7.1,
+      "ml_score": 85.3,
+      "val_auc": 0.561,
+      "strategy": "Mean Reversion",
+      "tier": "B",
+      "score": 46,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 22.8
     }
   ],
   "closed": [
@@ -2879,7 +2898,7 @@
     "run": 22,
     "label": "RSI(2) + Proven Only: Wide Stop, ML\u226570, No Underperformers (Run 22)",
     "created": "2026-07-16",
-    "total_logged": 111,
+    "total_logged": 112,
     "config": {
       "stop_loss_pct": 8.0,
       "take_profit_pct": 15.0,

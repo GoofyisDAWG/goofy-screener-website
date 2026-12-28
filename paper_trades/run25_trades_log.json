@@ -15,9 +15,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.8,
-      "current_price": 345.67,
-      "unrealised_pnl_pct": -0.058,
-      "days_held": 14,
+      "current_price": 344.38,
+      "unrealised_pnl_pct": -0.431,
+      "days_held": 16,
       "peak_pnl_pct": 2.365,
       "checkpoints": {
         "4": -1.284,
@@ -39,10 +39,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 30.8,
-      "current_price": 36.53,
-      "unrealised_pnl_pct": 6.501,
-      "days_held": 7,
-      "peak_pnl_pct": 6.501,
+      "current_price": 37.375,
+      "unrealised_pnl_pct": 8.965,
+      "days_held": 9,
+      "peak_pnl_pct": 8.965,
       "checkpoints": {
         "4": 1.05
       }
@@ -62,10 +62,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 30.8,
-      "current_price": 4124.0,
-      "unrealised_pnl_pct": 8.241,
-      "days_held": 7,
-      "peak_pnl_pct": 8.241,
+      "current_price": 4195.0,
+      "unrealised_pnl_pct": 10.105,
+      "days_held": 8,
+      "peak_pnl_pct": 10.105,
       "checkpoints": {
         "4": 8.241
       }
@@ -85,9 +85,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 32.0,
-      "current_price": 2610.0,
-      "unrealised_pnl_pct": 1.065,
-      "days_held": 6,
+      "current_price": 2603.0,
+      "unrealised_pnl_pct": 0.794,
+      "days_held": 7,
       "peak_pnl_pct": 1.781,
       "checkpoints": {
         "4": 1.723
@@ -108,11 +108,27 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 27.6,
-      "current_price": 1252.5,
-      "unrealised_pnl_pct": 0.28,
-      "days_held": 1,
+      "current_price": 1250.0,
+      "unrealised_pnl_pct": 0.08,
+      "days_held": 2,
       "peak_pnl_pct": 0.28,
       "checkpoints": {}
+    },
+    {
+      "asset": "6273.T",
+      "market": "JPX",
+      "entry_date": "2026-12-28",
+      "entry_price": 63370.0,
+      "hold_days_target": 20,
+      "size_pct": 7.1,
+      "ml_score": 85.3,
+      "val_auc": 0.561,
+      "strategy": "Mean Reversion",
+      "tier": "B",
+      "score": 46,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 22.8
     }
   ],
   "closed": [
@@ -2712,7 +2728,7 @@
     "run": 25,
     "label": "High Conviction ML: All Strategies, ML\u226585, Wide Stop (Run 25)",
     "created": "2026-07-16",
-    "total_logged": 106,
+    "total_logged": 107,
     "config": {
       "stop_loss_pct": 8.0,
       "take_profit_pct": 15.0,
