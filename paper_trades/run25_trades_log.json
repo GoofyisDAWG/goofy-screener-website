@@ -15,9 +15,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.8,
-      "current_price": 343.41,
-      "unrealised_pnl_pct": -0.711,
-      "days_held": 17,
+      "current_price": 338.46,
+      "unrealised_pnl_pct": -2.142,
+      "days_held": 18,
       "peak_pnl_pct": 2.365,
       "checkpoints": {
         "4": -1.284,
@@ -39,13 +39,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 30.8,
-      "current_price": 36.68,
-      "unrealised_pnl_pct": 6.939,
-      "days_held": 10,
+      "current_price": 36.385,
+      "unrealised_pnl_pct": 6.079,
+      "days_held": 11,
       "peak_pnl_pct": 7.813,
       "checkpoints": {
         "4": 1.05,
-        "10": 6.939
+        "10": 6.968
       }
     },
     {
@@ -63,12 +63,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 30.8,
-      "current_price": 4148.0,
-      "unrealised_pnl_pct": 8.871,
-      "days_held": 9,
-      "peak_pnl_pct": 10.105,
+      "current_price": 4198.0,
+      "unrealised_pnl_pct": 10.184,
+      "days_held": 10,
+      "peak_pnl_pct": 10.184,
       "checkpoints": {
-        "4": 8.241
+        "4": 8.241,
+        "10": 10.184
       }
     },
     {
@@ -86,9 +87,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 32.0,
-      "current_price": 2560.5,
-      "unrealised_pnl_pct": 0.503,
-      "days_held": 8,
+      "current_price": 2526.0,
+      "unrealised_pnl_pct": -0.851,
+      "days_held": 9,
       "peak_pnl_pct": 1.781,
       "checkpoints": {
         "4": 1.723
@@ -109,11 +110,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 27.6,
-      "current_price": 1249.0,
-      "unrealised_pnl_pct": 0.0,
-      "days_held": 3,
-      "peak_pnl_pct": 0.28,
-      "checkpoints": {}
+      "current_price": 1261.0,
+      "unrealised_pnl_pct": 0.961,
+      "days_held": 4,
+      "peak_pnl_pct": 0.961,
+      "checkpoints": {
+        "4": 0.961
+      }
     },
     {
       "asset": "6273.T",
@@ -130,10 +133,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 22.8,
-      "current_price": null,
-      "unrealised_pnl_pct": null,
+      "current_price": 65660.0,
+      "unrealised_pnl_pct": 2.835,
       "days_held": 1,
-      "peak_pnl_pct": 0.0,
+      "peak_pnl_pct": 2.835,
       "checkpoints": {}
     }
   ],
