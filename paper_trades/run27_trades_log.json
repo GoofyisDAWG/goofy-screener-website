@@ -1,30 +1,5 @@
 {
-  "open": [
-    {
-      "asset": "7741.T",
-      "market": "JPX",
-      "entry_date": "2026-12-09",
-      "entry_price": 24795.0,
-      "hold_days_target": 20,
-      "size_pct": 3.1,
-      "ml_score": 81.7,
-      "val_auc": 0.521,
-      "strategy": "Mean Reversion",
-      "tier": "B",
-      "score": 31,
-      "p7_verdict": "TRADE",
-      "adaptive_throttled": false,
-      "spy_adx_at_entry": 27.0,
-      "current_price": 25075.0,
-      "unrealised_pnl_pct": 1.129,
-      "days_held": 14,
-      "peak_pnl_pct": 1.553,
-      "checkpoints": {
-        "4": -0.444,
-        "10": -0.464
-      }
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "asset": "AMC.AX",
@@ -793,6 +768,34 @@
       "days_held": 5,
       "pnl_pct": 7.184,
       "peak_pnl_pct": 7.184,
+      "win": true,
+      "exit_reason": "SIGNAL_REVERSAL",
+      "reversal_verdict": "STAND DOWN"
+    },
+    {
+      "asset": "7741.T",
+      "market": "JPX",
+      "entry_date": "2026-12-09",
+      "entry_price": 24795.0,
+      "hold_days_target": 20,
+      "size_pct": 3.1,
+      "ml_score": 81.7,
+      "val_auc": 0.521,
+      "strategy": "Mean Reversion",
+      "tier": "B",
+      "score": 31,
+      "p7_verdict": "TRADE",
+      "adaptive_throttled": false,
+      "spy_adx_at_entry": 27.0,
+      "checkpoints": {
+        "4": -0.444,
+        "10": -0.464
+      },
+      "exit_date": "2026-12-31",
+      "exit_price": 24800.0,
+      "days_held": 16,
+      "pnl_pct": 0.02,
+      "peak_pnl_pct": 1.553,
       "win": true,
       "exit_reason": "SIGNAL_REVERSAL",
       "reversal_verdict": "STAND DOWN"

@@ -15,9 +15,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.8,
-      "current_price": 338.46,
-      "unrealised_pnl_pct": -2.142,
-      "days_held": 18,
+      "current_price": 336.43,
+      "unrealised_pnl_pct": -2.729,
+      "days_held": 19,
       "peak_pnl_pct": 2.365,
       "checkpoints": {
         "4": -1.284,
@@ -39,9 +39,9 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 27.7,
-      "current_price": 3249.0,
-      "unrealised_pnl_pct": -7.224,
-      "days_held": 12,
+      "current_price": 3278.0,
+      "unrealised_pnl_pct": -6.396,
+      "days_held": 13,
       "peak_pnl_pct": 0.0,
       "checkpoints": {
         "4": -4.169,
@@ -63,12 +63,13 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 33.6,
-      "current_price": 229.04,
-      "unrealised_pnl_pct": 1.619,
-      "days_held": 9,
+      "current_price": 225.775,
+      "unrealised_pnl_pct": 0.171,
+      "days_held": 10,
       "peak_pnl_pct": 2.853,
       "checkpoints": {
-        "4": -0.12
+        "4": -0.12,
+        "10": 0.171
       }
     },
     {
@@ -86,10 +87,10 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 29.3,
-      "current_price": 32030.0,
-      "unrealised_pnl_pct": -0.218,
-      "days_held": 6,
-      "peak_pnl_pct": 1.558,
+      "current_price": 32650.0,
+      "unrealised_pnl_pct": 1.713,
+      "days_held": 7,
+      "peak_pnl_pct": 1.713,
       "checkpoints": {
         "4": 0.125
       }
@@ -109,19 +110,19 @@
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
       "spy_adx_at_entry": 24.3,
-      "current_price": 521.7,
-      "unrealised_pnl_pct": 4.142,
-      "days_held": 4,
-      "peak_pnl_pct": 4.142,
+      "current_price": 510.7,
+      "unrealised_pnl_pct": 1.946,
+      "days_held": 5,
+      "peak_pnl_pct": 4.386,
       "checkpoints": {
-        "4": 4.142
+        "4": 4.386
       }
     },
     {
       "asset": "BLK",
       "market": "US",
       "entry_date": "2026-12-30",
-      "entry_price": 1118.795,
+      "entry_price": 1121.9399,
       "hold_days_target": 20,
       "size_pct": 1.3,
       "ml_score": 74.8,
@@ -131,7 +132,12 @@
       "score": 53,
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
-      "spy_adx_at_entry": 20.3
+      "spy_adx_at_entry": 20.3,
+      "current_price": 1104.7151,
+      "unrealised_pnl_pct": -1.535,
+      "days_held": 1,
+      "peak_pnl_pct": 0.0,
+      "checkpoints": {}
     },
     {
       "asset": "ALD.AX",
@@ -147,7 +153,12 @@
       "score": 35,
       "p7_verdict": "TRADE",
       "adaptive_throttled": false,
-      "spy_adx_at_entry": 20.3
+      "spy_adx_at_entry": 20.3,
+      "current_price": 34.64,
+      "unrealised_pnl_pct": -0.374,
+      "days_held": 1,
+      "peak_pnl_pct": 0.0,
+      "checkpoints": {}
     }
   ],
   "closed": [
